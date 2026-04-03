@@ -20,7 +20,7 @@ const PROPERTY_TYPES = [
   { type: 'INDUSTRIAL', label: 'Industrial', icon: '🏭', count: 386, description: 'Warehouses & factories' },
 ];
 
-const WHY_Lorrenzo = [
+const WHY_Ottera = [
   {
     icon: Shield,
     title: 'RERA Verified',
@@ -48,7 +48,7 @@ const TESTIMONIALS = [
     name: 'Rahul Garg',
     role: 'Serial Investor',
     avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face',
-    text: 'Lorrenzo\'s investment insights helped me identify a commercial property in Bangalore that yielded 18% ROI. The advisor I connected with was phenomenal.',
+    text: 'Ottera City\'s investment insights helped me identify a commercial property in Bangalore that yielded 18% ROI. The advisor I connected with was phenomenal.',
     rating: 5,
     investment: '₹2.4 Cr portfolio',
   },
@@ -56,7 +56,7 @@ const TESTIMONIALS = [
     name: 'Sneha Patel',
     role: 'First-time Buyer',
     avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face',
-    text: 'As a first-time buyer, I was overwhelmed. Lorrenzo\'s advisor guided me through every step and helped me find the perfect 3BHK within my budget.',
+    text: 'As a first-time buyer, I was overwhelmed. Ottera City\'s advisor guided me through every step and helped me find the perfect 3BHK within my budget.',
     rating: 5,
     investment: '₹98L home',
   },
@@ -64,7 +64,7 @@ const TESTIMONIALS = [
     name: 'Kiran Kumar',
     role: 'NRI Investor',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face',
-    text: 'Managing Indian real estate from Dubai was my biggest challenge. Lorrenzo made it seamless — from discovery to documentation, everything digital.',
+    text: 'Managing Indian real estate from Dubai was my biggest challenge. Ottera City made it seamless — from discovery to documentation, everything digital.',
     rating: 5,
     investment: '₹5.2 Cr NRI portfolio',
   },
@@ -354,7 +354,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ── WHY Lorrenzo ────────────────────────────────────── */}
+        {/* ── WHY Ottera ────────────────────────────────────── */}
         <section className="py-24 bg-white dark:bg-slate-950">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -370,7 +370,7 @@ export default function HomePage() {
                 </p>
 
                 <div className="grid grid-cols-2 gap-4">
-                  {WHY_Lorrenzo.map(({ icon: Icon, title, description }) => (
+                  {WHY_Ottera.map(({ icon: Icon, title, description }) => (
                     <div key={title} className="p-5 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-white/5">
                       <div className="w-10 h-10 bg-gold-50 dark:bg-gold-500/10 rounded-xl flex items-center justify-center mb-3">
                         <Icon className="w-5 h-5 text-gold-600 dark:text-gold-400" />
@@ -437,7 +437,7 @@ export default function HomePage() {
             <div className="text-center mb-14">
               <p className="text-xs font-semibold text-gold-500 uppercase tracking-widest mb-3">Social Proof</p>
               <h2 className="font-display text-5xl font-bold text-white">
-                Investors Love <span className="italic text-gold-400">Lorrenzo</span>
+                Investors Love <span className="italic text-gold-400">Ottera City</span>
               </h2>
             </div>
 
@@ -486,7 +486,7 @@ export default function HomePage() {
               <span className="italic text-gold-500">Starts Here</span>
             </h2>
             <p className="text-lg text-slate-500 dark:text-slate-400 mb-10 max-w-2xl mx-auto">
-              Join 12,500+ investors who trust Lorrenzo to find, evaluate and invest in the right properties.
+              Join 12,500+ investors who trust Ottera City to find, evaluate and invest in the right properties.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link

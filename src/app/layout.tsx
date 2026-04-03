@@ -26,18 +26,18 @@ const dmMono = DM_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Lorrenzo — Premium Real Estate Investment Platform',
-    template: '%s | Lorrenzo',
+    default: 'Ottera City — Premium Real Estate Investment Platform',
+    template: '%s | Ottera City',
   },
   description: 'Discover, analyse and invest in premium real estate across India. Land, residential, commercial and industrial properties with AI-powered investment insights.',
   keywords: ['real estate', 'property investment', 'India', 'land', 'commercial property', 'ROI'],
-  authors: [{ name: 'Lorrenzo' }],
+  authors: [{ name: 'Ottera City' }],
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://lorrenzo.in',
-    siteName: 'Lorrenzo',
-    title: 'Lorrenzo — Premium Real Estate Investment Platform',
+    url: 'https://otteracity.in',
+    siteName: 'Ottera City',
+    title: 'Ottera City — Premium Real Estate Investment Platform',
     description: 'Discover and invest in premium real estate across India.',
   },
   icons: {
