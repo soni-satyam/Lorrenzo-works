@@ -59,7 +59,7 @@ export function Navbar() {
                 </div>
               </div>
               <span className="font-display text-3xl font-bold text-white tracking-tight">
-                Lorrenzo
+                Ottera City
               </span>
             </Link>
 

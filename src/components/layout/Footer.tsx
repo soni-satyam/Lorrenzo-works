@@ -70,7 +70,7 @@ export function Footer() {
                   <Building2 className="w-4 h-4 text-slate-950 relative z-10 -rotate-12 group-hover:-rotate-45 transition-transform duration-500" />
                 </div>
               </div>
-              <span className="font-display text-2xl font-bold text-white tracking-tight">Lorrenzo</span>
+              <span className="font-display text-2xl font-bold text-white tracking-tight">Ottera City</span>
             </Link>
             <p className="text-sm text-white/40 leading-relaxed mb-6 max-w-xs">
               India's premier real estate investment platform. Discover, analyse and invest in properties with confidence.
@@ -112,7 +112,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-14 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/25">
-            © {new Date().getFullYear()} Lorrenzo Technologies Pvt. Ltd. All rights reserved.
+            © {new Date().getFullYear()} Ottera City Technologies Pvt. Ltd. All rights reserved.
           </p>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
